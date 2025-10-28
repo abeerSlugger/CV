@@ -1,0 +1,108 @@
+body {
+    background-color: pink;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 800px;
+  background: #ffffff;
+  margin: 40px auto;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+
+header {
+  text-align: center;
+  border-bottom: 3px solid #4a90e2;
+  padding-bottom: 20px;
+}
+
+.profile-photo {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #4a90e2;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 10px 0 5px;
+  color: #222;
+}
+
+h3 {
+  margin: 0;
+  font-weight: 500;
+  color: #555;
+  font-style: italic;
+}
+.about {
+  margin: 20px 0;
+  padding: 15px;
+  background: #eef6fc;
+  border-left: 4px solid #4a90e2;
+  border-radius: 8px;
+  font-style: normal;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #4a90e2;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f5faff;
+}
+
+
+section {
+  margin-top: 25px;
+}
+
+h2 {
+  display: inline-block;
+  color: #4a90e2;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #4a90e2;
+}
+
+
+ul {
+  list-style-type: disc;
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+
+tr:hover {
+  background-color: #dceefd;
+  transition: 0.3s;
+}
